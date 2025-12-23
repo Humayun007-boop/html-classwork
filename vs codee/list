@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First HTML Page</title>
+</head>
+<body>
+
+    <h2>Welcome to My HTML Practice</h2>
+
+    <p>This is my first HTML page. I am learning basic tags and structure.</p>
+
+    <em>This text is emphasized.</em><br><br>
+
+    <strong>This text is bold or strong.</strong><br><br>
+
+    <a href="https://www.google.com">Visit Google</a>
+
+</body>
+</html>
+<head>
+    <title>Lists and More</title>
+</head>
+<body>
+
+    <h2>My Hobbies</h2>
+    <ol>
+        <li>Reading</li>
+        <li>Football</li>
+        <li>Photography</li>
+    </ol>
+
+    <h2>My Favorite Movies</h2>
+    <ul>
+        <li>Inception</li>
+        <li>Avengers Endgame</li>
+        <li>Interstellar</li>
+    </ul>
+
+    <h2>My Favorite Websites</h2>
+    <a href="https://www.youtube.com">YouTube</a><br>
+    <a href="https://www.wikipedia.org">Wikipedia</a><br>
+    <a href="https://www.github.com">GitHub</a><br><br>
+
+     
+    <h2>Table Example</h2>
+    <table border="1">
+        <tr>
+            <th>Marks</th>
+            <th>Ali</th>
+            <th>Ahmed</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>7</td>
+            <td>6</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>5</td>
+            <td>8</td>
+        </tr>
+    </table>
+
+</body>
+</html>

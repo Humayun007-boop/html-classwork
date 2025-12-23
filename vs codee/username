@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First HTML Page</title>
+</head>
+<body>
+
+    <h2>Welcome to My HTML Practice</h2>
+
+    <p>This is my first HTML page. I am learning basic tags and structure.</p>
+
+    <em>This text is emphasized.</em><br><br>
+
+    <strong>This text is bold or strong.</strong><br><br>
+
+    <a href="https://www.google.com">Visit Google</a>
+
+</body>
+</html>
+<head>
+    <title>Lists and More</title>
+</head>
+<body>
+
+    <h2>My Hobbies</h2>
+    <ol>
+        <li>Reading</li>
+        <li>Football</li>
+        <li>Photography</li>
+    </ol>
+
+    <h2>My Favorite Movies</h2>
+    <ul>
+        <li>Inception</li>
+        <li>Avengers Endgame</li>
+        <li>Interstellar</li>
+    </ul>
+
+    <h2>My Favorite Websites</h2>
+    <a href="https://www.youtube.com">YouTube</a><br>
+    <a href="https://www.wikipedia.org">Wikipedia</a><br>
+    <a href="https://www.github.com">GitHub</a><br><br>
+
+     
+    <h2>Table Example</h2>
+    <table border="1">
+        <tr>
+            <th>Marks</th>
+            <th>Ali</th>
+            <th>Ahmed</th>
+        </tr>
+        <tr>
+            <td>Quiz 1</td>
+            <td>7</td>
+            <td>6</td>
+        </tr>
+        <tr>
+            <td>Quiz 2</td>
+            <td>5</td>
+            <td>8</td>
+        </tr>
+    </table>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Forms & CSS Lab</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h1 {
+            color: darkgreen;
+            text-align: center;
+        }
+
+        .container {
+            width: 400px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 2px solid #333;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>IoBM Web Lab</h1>
+
+<div class="container">
+
+    <!-- HTML Form -->
+    <form>
+
+        <!-- Textbox -->
+        <label>
+            Username:
+            <input type="text" name="username" required>
+        </label>
+
+        <!-- Password -->
+        <label>
+            Password:
+            <input type="password" name="password" required>
+        </label>
+
+                <label>Gender:</label>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+
+                <label>Languages:</label>
+        <input type="checkbox" name="language" value="urdu"> Urdu
+        <input type="checkbox" name="language" value="english"> English
+        <input type="checkbox" name="language" value="arabic"> Arabic
+
+                <label>
+            Nationality:
+            <select name="nationality">
+                <option>Pakistani</option>
+                <option>Nepali</option>
+                <option>Others</option>
+            </select>
+        </label>
+
+            <label>
+            Comments:
+            <textarea rows="3" cols="30"></textarea>
+        </label>
+
+                <button type="submit"
+            style="margin-top:15px; background-color:green; color:white;">
+            Submit
+        </button>
+
+    </form>
+</div>
+
